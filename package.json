@@ -1,0 +1,6 @@
+{
+  "private": true,
+  "devDependencies": {
+    "puppeteer": "26.3.0"
+  }
+}

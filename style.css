@@ -192,14 +192,26 @@ section {
   border-radius: 3px;
 }
 
+/* ── Small screens ── */
+@media screen and (max-width: 700px) {
+  body { padding: 1.5rem 1rem; }
+  .top-header, .body { grid-template-columns: minmax(0, 1fr); }
+  .top-header { gap: 1rem; }
+  .contact-block { text-align: left; }
+}
+
 /* ── Print ── */
 @media print {
   body {
     padding: 0;
-    font-size: 11px;
     line-height: 1.45;
   }
   .page { max-width: 100%; }
+  .pdf-link { display: none; }
+
+  /* Keep entries whole and headings with their content */
+  .entry, .project { break-inside: avoid; }
+  h2.section-title { break-after: avoid; }
 
   /* Tighten header */
   .top-header {

@@ -4,6 +4,11 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Tucker Parker-Warwick — Resume</title>
+  <meta name="description" content="DevOps Engineer automating AWS infrastructure, CI/CD pipelines, and developer workflows." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Tucker Parker-Warwick — Resume" />
+  <meta property="og:description" content="DevOps Engineer automating AWS infrastructure, CI/CD pipelines, and developer workflows." />
+  <meta property="og:url" content="https://tuckerwarlock.github.io/resume/" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -14,12 +19,13 @@
     <div class="name-block">
       <h1>Tucker Parker-Warwick</h1>
       <div class="job-title">DevOps Engineer</div>
-      <p class="summary">6+ years automating AWS infrastructure, CI/CD pipelines, and developer workflows. Currently enabling agentic development and managing multi-account cloud governance at scale.</p>
+      <p class="summary">4+ years automating AWS infrastructure, CI/CD pipelines, and developer workflows, building on 3 years in production support. Currently enabling agentic development and managing multi-account cloud governance at scale.</p>
     </div>
     <div class="contact-block">
       <div>Colorado — Remote</div>
       <div><a href="https://www.linkedin.com/in/tuckerwarlock/">linkedin.com/in/tuckerwarlock</a></div>
       <div><a href="https://github.com/TuckerWarlock">github.com/TuckerWarlock</a></div>
+      <div class="pdf-link"><a href="resume.pdf">Download PDF</a></div>
     </div>
   </div>
 
@@ -38,10 +44,10 @@
           <div class="dates">July 2025 – Present</div>
           <ul>
             <li>Enabled agentic development across the engineering org by deploying GitHub Copilot to 80+ engineers (GitHub) and Kiro to 200+ engineers (AWS); automated user access provisioning, authored supporting documentation, and drove adoption of steering docs (<code>copilot-instructions.md</code>, <code>AGENTS.md</code>) in repositories</li>
-            <li>Mentoring three engineers (DevOps, Associate, New Grad) on IaC and best practices, DevOps methodologies, cloud governance, and AI responsible use</li>
-            <li>Streamlined SSO/SAML certificate rotation for Entra ID enterprise applications; coordinated with Azure AD admins to ensure zero-downtime</li>
-            <li>Architecting AWS solutions for GitHub self-hosted runners, AMIs, ECR repositories, and IAM/Identity Center</li>
-            <li>Automating GitHub organization administration including branch protections, Actions pipelines, and Deployments across ~300 users and 20 teams</li>
+            <li>Mentoring three engineers (DevOps, Associate, New Grad) on IaC and best practices, DevOps methodologies, cloud governance, and responsible AI use</li>
+            <li>Streamlined SSO/SAML certificate rotation for Entra ID enterprise applications; coordinated with Entra ID admins to ensure zero downtime</li>
+            <li>Architecting AWS solutions for GitHub self-hosted runners, AMIs, Docker images and ECR repositories, and IAM/Identity Center</li>
+            <li>Automating GitHub organization administration including branch protections, Actions pipelines, Deployments, and Renovate/Dependabot</li>
           </ul>
         </div>
 
@@ -51,10 +57,10 @@
           <div class="dates">August 2022 – July 2025</div>
           <ul>
             <li>Primary DevOps support for development teams, managing AWS infrastructure changes, SSO/IAM access, and incident resolution across a multi-account environment</li>
-            <li>Implemented and maintained IaC solutions using Terraform Cloud for AWS, and SSO app integrations via EntraID (Azure)</li>
+            <li>Implemented and maintained IaC solutions using Terraform Cloud for AWS, and SSO app integrations via Entra ID</li>
             <li>Owned GitHub organization governance — team structures, repository permissions, security policies, and code ownership standards for ~300 users across 20 teams</li>
             <li>Automated user onboarding/offboarding workflows; built Jira Service Management automations that generate GitHub PRs for the IaC solution</li>
-            <li>Deployed and maintained AWS services including EKS, CodeBuild/Pipeline, SSM Params, Secrets, and CloudWatch Synthetic Canaries</li>
+            <li>Deployed and maintained AWS services including EKS (with ArgoCD), CodeBuild/CodePipeline, SSM Params, Secrets, and CloudWatch Synthetic Canaries</li>
           </ul>
         </div>
 
@@ -99,12 +105,12 @@
           <div class="proj-title">CloudWatch Synthetics Canaries</div>
           <ul>
             <li>First rollout of canaries monitored health endpoints for EKS applications, providing early detection for service degradation across environments</li>
-            <li>Second canary group used Puppeteer scripts to validate login pages across multiple web portals before Auth0 alerting was in place</li>
+            <li>Second canary group used Puppeteer scripts to validate login pages across multiple web portals</li>
           </ul>
         </div>
 
         <div class="project">
-          <div class="proj-title">AWS Resource Tagging Initiative</div>
+          <div class="proj-title">AWS Resource Tagging Initiative <span class="proj-role">— Python/Boto3</span></div>
           <ul>
             <li>Architected org-wide tagging via Terraform provider-level defaults; drove compliance from 65% to 90%+ across 200+ accounts in 15+ regions</li>
             <li>Enforced standards using AWS Config custom Lambda rules with automated SES email reporting and Grafana dashboards for week-over-week visibility</li>
@@ -116,14 +122,14 @@
           <div class="proj-title">Terraform Workspace Modernization</div>
           <ul>
             <li>Evaluating IaC platform alternatives following IBM's acquisition of HashiCorp</li>
-            <li>Leading prerequisite upgrade of 100–300 workspaces from legacy versions (0.13–1.x) to Terraform ≥1.6</li>
+            <li>Leading prerequisite upgrade of 100+ workspaces from legacy versions (0.13–1.5) to Terraform ≥1.6</li>
           </ul>
         </div>
 
         <div class="project">
           <div class="proj-title">SSO Access Automation</div>
           <ul>
-            <li>Migrated IdP from OneLogin to Azure AD (Entra ID), managing 15 SaaS application integrations</li>
+            <li>Migrated IdP from OneLogin to Entra ID (formerly Azure AD), managing 15 SaaS application integrations</li>
             <li>Designed access request workflow: Slack channel → Jira Service Management → automated GitHub PRs → Terraform workspaces → Entra ID group membership</li>
             <li>All user access is version-controlled in GitHub and applied via Terraform, providing a full audit trail without manual provisioning</li>
           </ul>
@@ -138,7 +144,7 @@
       <section>
         <h2 class="section-title">Skills</h2>
         <ul class="skills-list">
-          <li>AWS (IAM &amp;Identity Center, EKS, CodeBuild/CodePipeline, Config)</li>
+          <li>AWS (IAM &amp; Identity Center, EKS, CodeBuild/CodePipeline, Config)</li>
           <li>IaC - Terraform Cloud</li>
           <li>GitHub - Organization Administration, Actions, Renovate/Dependabot</li>
           <li>AI tooling - GitHub Copilot &amp; Kiro (AWS)</li>
