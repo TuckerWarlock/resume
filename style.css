@@ -203,6 +203,7 @@ section {
 /* ── Print ── */
 @media print {
   body {
+    font-family: 'Times New Roman', 'Liberation Serif', serif; /* same page count on macOS and CI */
     padding: 0;
     line-height: 1.45;
   }
@@ -221,7 +222,7 @@ section {
   }
   .name-block h1 { font-size: 1.75rem; }
   .name-block .job-title { font-size: 1.05rem; }
-  .name-block .summary { font-size: 0.82rem; margin-top: 0.35rem; }
+  .name-block .summary { font-size: 0.82rem; margin-top: 0.35rem; max-width: 445px; } /* stay within the main column */
   .contact-block { font-size: 0.8rem; line-height: 1.55; }
 
   /* Tighten body columns */
